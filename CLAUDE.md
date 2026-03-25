@@ -31,9 +31,11 @@ Skills live in `.claude/skills/`. Each skill gets its own folder with a `SKILL.m
 
 Skills are built organically as recurring workflows emerge. Don't create them preemptively — wait until a pattern repeats.
 
-### Skills to Build (Backlog)
+### Active Skills
 
-These emerged from onboarding and will be built as needed:
+- **Research** (`/research <topic>`) — Deep, context-aware research via Perplexity API. See `.claude/skills/research/SKILL.md`.
+
+### Skills to Build (Backlog)
 
 1. **Job search assistant** — Search for PM roles, track applications, prep for interviews
 2. **Team task tracker** — Log delegated tasks, track status, prompt for follow-ups
